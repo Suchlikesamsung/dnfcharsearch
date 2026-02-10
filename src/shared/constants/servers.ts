@@ -1,0 +1,13 @@
+export const SERVER_NAME_MAP: Record<string, string> = {
+  cain: '카인',
+  diregie: '디레지에',
+  siroco: '시로코',
+  prey: '프레이',
+  casillas: '카시야스',
+  hilder: '힐더',
+  anton: '안톤',
+  bakal: '바칼',
+  all: '전체',
+};
+
+export const getServerName = (id: string) => SERVER_NAME_MAP[id] ?? id;
